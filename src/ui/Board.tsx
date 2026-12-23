@@ -7,8 +7,8 @@ import { Tile } from './Tile.tsx';
 
 const POSITIONS = ['self', 'right', 'across', 'left'] as const;
 
-export function Board({ view, announcements, numbers }: {
-  view: PlayerView; announcements: readonly Announcement[]; numbers: boolean;
+export function Board({ view, announcements, numbers, frames }: {
+  view: PlayerView; announcements: readonly Announcement[]; numbers: boolean; frames: boolean;
 }) {
   const { phase } = view;
   const active = phase.type === 'turn' || phase.type === 'afterCall' ? phase.seat : null;
@@ -19,6 +19,7 @@ export function Board({ view, announcements, numbers }: {
         const position = POSITIONS[positionOf(p.seat)];
         return (
           <div key={p.seat}>
+            {frames && <div className={`river-frame at-${position}`} aria-hidden="true">{position === 'self' && p.river.length === 0 && <span>あなたの捨て牌</span>}</div>}
             <River river={p.river} position={position} target={target} numbers={numbers} name={playerName(p.seat)} />
             {position !== 'self' && (
               <div className={`opponent at-${position}`}>

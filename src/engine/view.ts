@@ -40,7 +40,7 @@ function publicPlayer(r: RoundState, seat: Seat): PublicPlayer {
     score: r.scores[seat],
     handCount: p.hand.length,
     melds: p.melds.map((m) => ({ type: m.type, tiles: [...m.tiles], from: m.from, calledTile: m.calledTile })),
-    river: p.river.map((d) => ({ tile: d.tile, tsumogiri: d.tsumogiri, riichi: d.riichi, calledBy: d.calledBy })),
+    river: p.river.map((d) => ({ tile: d.tile, tsumogiri: d.tsumogiri, riichi: d.riichi, calledBy: d.calledBy, order: d.order })),
     riichi: p.riichi,
     ippatsu: p.ippatsu,
   };

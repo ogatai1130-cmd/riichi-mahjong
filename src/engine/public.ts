@@ -49,6 +49,8 @@ export interface Discard {
   readonly riichi: boolean;
   /** 鳴かれた牌なら鳴いた人 */
   readonly calledBy: Seat | null;
+  /** 局の中で何番目の捨て牌か(0から)．リーチの後に通った牌を知るのに使う */
+  readonly order: number;
 }
 
 export type RiichiState = 'none' | 'riichi' | 'double';

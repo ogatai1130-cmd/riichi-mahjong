@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" width="720" height="620" role="img" aria-label="図5 CPUレベル2が打牌を決める流れ" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',IPAPGothic,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#444"/></marker></defs><rect width="720" height="620" fill="#fff"/>
+<text x="360" y="30" font-size="19" fill="#222" text-anchor="middle" font-weight="bold">図5 CPUレベル2が打牌を決める流れ</text>
+<rect x="210" y="50" width="300" height="64" rx="8" fill="#f1f1f1" stroke="#777" stroke-width="1.8"/>
+<text x="360.0" y="77.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">見える情報(PlayerView)</text>
+<text x="360.0" y="97.0" font-size="12.5" fill="#222" text-anchor="middle">自分の手牌，全員の河と副露，ドラ，点数</text>
+<path d="M280 114 L280 134 L120 134 L120 158" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M360 114 L360 158" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M440 114 L440 134 L600 134 L600 158" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="20" y="160" width="200" height="84" rx="8" fill="#e3eefc" stroke="#2f6fb7" stroke-width="1.8"/>
+<text x="120.0" y="187.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">速さ</text>
+<text x="120.0" y="207.0" font-size="12.5" fill="#222" text-anchor="middle">向聴数と受け入れ枚数から</text>
+<text x="120.0" y="227.0" font-size="12.5" fill="#222" text-anchor="middle">和了できる見込みを計算</text>
+<rect x="260" y="160" width="200" height="84" rx="8" fill="#e3eefc" stroke="#2f6fb7" stroke-width="1.8"/>
+<text x="360.0" y="187.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">高さ</text>
+<text x="360.0" y="207.0" font-size="12.5" fill="#222" text-anchor="middle">役とドラから</text>
+<text x="360.0" y="227.0" font-size="12.5" fill="#222" text-anchor="middle">和了時の点数を見積もる</text>
+<rect x="500" y="160" width="200" height="84" rx="8" fill="#fde4e4" stroke="#b83a3a" stroke-width="1.8"/>
+<text x="600.0" y="187.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">危険度</text>
+<text x="600.0" y="207.0" font-size="12.5" fill="#222" text-anchor="middle">相手の待ちの形を数え，</text>
+<text x="600.0" y="227.0" font-size="12.5" fill="#222" text-anchor="middle">放銃率 × 失点を計算</text>
+<path d="M120 244 L120 298" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M290 244 L290 298" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M560 244 L560 270 L325 270 L325 298" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M640 244 L640 418" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="20" y="300" width="320" height="70" rx="8" fill="#fdeedb" stroke="#c27a1a" stroke-width="1.8"/>
+<text x="180.0" y="330.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">攻めの価値</text>
+<text x="180.0" y="350.0" font-size="12.5" fill="#222" text-anchor="middle">見込み × 点数 − この先の危険</text>
+<rect x="380" y="300" width="220" height="70" rx="8" fill="#e4f4e6" stroke="#3a8a4a" stroke-width="1.8"/>
+<text x="490.0" y="330.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">降りの価値</text>
+<text x="490.0" y="350.0" font-size="12.5" fill="#222" text-anchor="middle">0点(和了を諦め，安全に打つ)</text>
+<path d="M180 370 L180 418" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M490 370 L490 418" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="20" y="420" width="680" height="64" rx="8" fill="#fdeedb" stroke="#c27a1a" stroke-width="1.8"/>
+<text x="360.0" y="447.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">捨てる牌ごとの期待値</text>
+<text x="360.0" y="467.0" font-size="12.5" fill="#222" text-anchor="middle">攻めと降りの大きいほう − 今捨てる牌の危険</text>
+<path d="M360 484 L360 518" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="160" y="520" width="400" height="64" rx="8" fill="#f1f1f1" stroke="#777" stroke-width="1.8"/>
+<text x="360.0" y="547.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">期待値が最も大きい行動を選ぶ</text>
+<text x="360.0" y="567.0" font-size="12.5" fill="#222" text-anchor="middle">打牌とリーチ．鳴きは，見送る場合の価値と比べる</text>
+</svg>

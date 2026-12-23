@@ -44,7 +44,7 @@ export function Game({ session, settings, updateSettings, onQuit }: {
         <button className="menu-button" onClick={() => setMenu(true)} aria-label="メニュー">≡</button>
       </header>
 
-      <Board view={view} announcements={announcements} numbers={settings.numbers} />
+      <Board view={view} announcements={announcements} numbers={settings.numbers} frames={settings.frames} />
       <OwnArea
         view={view} legal={legal} settings={settings} skipCalls={skipCalls} setSkipCalls={setSkipCalls}
         onAct={(a) => session.act(a)}

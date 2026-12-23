@@ -61,9 +61,16 @@ button.primary { background: var(--gold); color: var(--ink); border: 0; border-r
   position: relative; height: calc(var(--u) * 322); flex: none;
 }
 /* 中心を原点に回転させ，4人とも「自分の手前」に置いた形で描く */
-.river, .opponent { position: absolute; left: 50%; top: calc(var(--u) * 174); transform-origin: 0 0; }
+.river, .river-frame, .opponent { position: absolute; left: 50%; top: calc(var(--u) * 174); transform-origin: 0 0; }
 .at-self { --turn: 0deg; } .at-right { --turn: -90deg; } .at-across { --turn: 180deg; } .at-left { --turn: 90deg; }
 .river { transform: rotate(var(--turn)) translate(calc(var(--half) * -1), calc(var(--half) + var(--u) * 2)); }
+/* 初心者向けの目印: 6枚×3段の置き場所 */
+.river-frame {
+  width: calc(var(--half) * 2); height: calc(var(--tw) * 4); display: grid; place-items: center; font-size: calc(var(--u) * 12);
+  outline: calc(var(--u) * 1.2) solid #ffffff8c; border-radius: calc(var(--u) * 3);
+  transform: rotate(var(--turn)) translate(calc(var(--half) * -1), calc(var(--half) + var(--u) * 2));
+}
+.river-frame.at-self { outline: calc(var(--u) * 2) solid #fff; background: #ffffff14; }
 .river-row { display: flex; height: calc(var(--tw) * 4 / 3); }
 .opponent {
   --tw: calc(var(--u) * 17); display: flex; align-items: flex-end; gap: calc(var(--u) * 4); height: calc(var(--u) * 23);

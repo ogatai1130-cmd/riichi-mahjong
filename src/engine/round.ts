@@ -182,7 +182,8 @@ function discard(r: RoundState, seat: Seat, tile: TileId, riichi: boolean): void
   const p = r.players[seat];
   const tsumogiri = r.phase.type === 'turn' && r.phase.drawn === tile;
   takeFromHand(r, seat, [tile]);
-  p.river.push({ tile, tsumogiri, riichi, calledBy: null });
+  const order = r.players.reduce((n, x) => n + x.river.length, 0);
+  p.river.push({ tile, tsumogiri, riichi, calledBy: null, order });
   p.missedThisTurn = false;
   p.ippatsu = false;
   openReaction(r, { cause: 'discard', tile, from: seat, abort: abortAfterDiscard(r), declaresRiichi: riichi });

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { level1 } from '../ai/level1.ts';
+import { AGENTS, type AgentId } from '../ai/agents.ts';
 import { GameSession } from '../app/session.ts';
 import type { Seed } from '../core/random.ts';
 import type { GameLength } from '../engine/state.ts';
@@ -12,6 +12,7 @@ const newSeed = (): Seed => [...crypto.getRandomValues(new Uint32Array(4))] as u
 const wait = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
 
 interface Match {
+  readonly cpu: AgentId;
   readonly length: GameLength;
   readonly seed: Seed;
 }
@@ -42,12 +43,21 @@ export function App() {
           </label>
         ))}
       </fieldset>
-      <button className="primary start" onClick={() => setMatch({ length, seed: newSeed() })}>対局を始める</button>
+      <fieldset className="choice">
+        <legend>相手の CPU 3人の強さ</legend>
+        {([['level1', 'レベル1', '鳴かずに攻める'], ['level2', 'レベル2', '守りと鳴きも使う']] as const).map(([value, label, note]) => (
+          <label key={value} className={settings.cpu === value ? 'on' : ''}>
+            <input type="radio" name="cpu" checked={settings.cpu === value} onChange={() => updateSettings({ cpu: value })} />
+            <b>{label}</b>
+            <small>{note}</small>
+          </label>
+        ))}
+      </fieldset>
+      <button className="primary start" onClick={() => setMatch({ cpu: settings.cpu, length, seed: newSeed() })}>対局を始める</button>
       <details>
         <summary>設定</summary>
         <SettingsForm settings={settings} update={updateSettings} />
       </details>
-      <p className="note">相手は CPU レベル1の3人です．</p>
     </main>
   );
 }
@@ -60,7 +70,10 @@ function MatchScreen({ match, settings, updateSettings, onQuit }: {
 }) {
   // 開発時の StrictMode は useEffect を2回動かすので，対局はその中で作り直す
   const [session, setSession] = useState<GameSession | null>(null);
-  const options = useMemo(() => ({ ...match, opponents: [level1, level1, level1] as const, wait }), [match]);
+  const options = useMemo(() => {
+    const cpu = AGENTS[match.cpu];
+    return { length: match.length, seed: match.seed, opponents: [cpu, cpu, cpu] as const, wait };
+  }, [match]);
   useEffect(() => {
     const s = new GameSession(options);
     setSession(s);

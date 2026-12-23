@@ -14,6 +14,7 @@
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.ui.json",
     "sim": "node src/sim/run.ts",
+    "compare": "node src/sim/compare.ts",
     "replay": "node tools/replay.ts",
     "score": "node tools/score.ts",
     "docs:cases": "node tools/list-cases.ts"

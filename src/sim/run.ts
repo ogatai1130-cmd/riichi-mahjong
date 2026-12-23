@@ -1,9 +1,9 @@
 /**
  * 自動対局のコマンド．1手ごとに整合性を検査し，結果を集計する．
- * 使い方: npm run sim -- [局数=1000] [打ち手=level1|random] [seed の名前=default]
+ * 使い方: npm run sim -- [局数=1000] [打ち手=level1|level2|random] [seed の名前=default]
  */
 import type { Agent } from '../ai/agent.ts';
-import { level1 } from '../ai/level1.ts';
+import { AGENTS, isAgentId } from '../ai/agents.ts';
 import { createRandom, seedFrom } from '../core/random.ts';
 import type { RoundResult } from '../engine/public.ts';
 import { playGame } from './play.ts';
@@ -16,7 +16,7 @@ if (!Number.isInteger(target) || target <= 0) throw new Error('局数は正の�
 
 /** 対局ごとの4人の打ち手 */
 function agentsFor(id: string): Agent[] {
-  if (player === 'level1') return [level1, level1, level1, level1];
+  if (isAgentId(player)) return [0, 1, 2, 3].map(() => AGENTS[player]);
   if (player !== 'random') throw new Error(`打ち手がありません: ${player}`);
   // 打ち方の偏りを対局ごとに変え，広い範囲の局面を通す
   const random = createRandom(seedFrom(`agent/${id}`));

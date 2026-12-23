@@ -111,7 +111,7 @@ export class Table {
 }
 
 export const river = (text: string, calledBy: Seat | null = null): Discard[] =>
-  parseTiles(text).map((tile) => ({ tile, tsumogiri: false, riichi: false, calledBy }));
+  parseTiles(text).map((tile, order) => ({ tile, tsumogiri: false, riichi: false, calledBy, order }));
 
 export const gameWith = (round: RoundState, over: Partial<GameState> = {}): GameState => ({
   length: 'tonpu', seed: [1, 2, 3, 4], initialDealer: 0, kyoku: 0, roundIndex: 0, round, status: 'playing', standings: null,
