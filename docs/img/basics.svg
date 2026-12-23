@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 585" width="720" height="585" role="img" aria-label="図5 麻雀の基本の形" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',IPAPGothic,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#444"/></marker></defs>
+<rect width="720" height="585" fill="#fff"/>
+<text x="360.0" y="30" font-size="19" fill="#111" text-anchor="middle" font-weight="bold">図5 麻雀の基本の形</text>
+<text x="20" y="64" font-size="16" fill="#111" text-anchor="start" font-weight="bold">和了の形 = 面子4つ + 雀頭1つ(合計14枚)</text>
+<rect x="20" y="80" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="39" y="104" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">2</text>
+<text x="39" y="124" font-size="14" fill="#b22" text-anchor="middle" font-weight="bold">萬</text>
+<rect x="60" y="80" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="79" y="104" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">3</text>
+<text x="79" y="124" font-size="14" fill="#b22" text-anchor="middle" font-weight="bold">萬</text>
+<rect x="100" y="80" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="119" y="104" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">4</text>
+<text x="119" y="124" font-size="14" fill="#b22" text-anchor="middle" font-weight="bold">萬</text>
+<path d="M20 140 v6 h118 v-6" fill="none" stroke="#444" stroke-width="1.6"/>
+<text x="80.0" y="164" font-size="13" fill="#222" text-anchor="middle">順子(連番)</text>
+<rect x="154" y="80" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="173" y="104" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<text x="173" y="124" font-size="14" fill="#2f6fb7" text-anchor="middle" font-weight="bold">筒</text>
+<rect x="194" y="80" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="213" y="104" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">7</text>
+<text x="213" y="124" font-size="14" fill="#2f6fb7" text-anchor="middle" font-weight="bold">筒</text>
+<rect x="234" y="80" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="253" y="104" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">8</text>
+<text x="253" y="124" font-size="14" fill="#2f6fb7" text-anchor="middle" font-weight="bold">筒</text>
+<path d="M154 140 v6 h118 v-6" fill="none" stroke="#444" stroke-width="1.6"/>
+<text x="214.0" y="164" font-size="13" fill="#222" text-anchor="middle">順子</text>
+<rect x="288" y="80" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="307" y="115" font-size="22" fill="#b22" text-anchor="middle" font-weight="bold">中</text>
+<rect x="328" y="80" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="347" y="115" font-size="22" fill="#b22" text-anchor="middle" font-weight="bold">中</text>
+<rect x="368" y="80" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="387" y="115" font-size="22" fill="#b22" text-anchor="middle" font-weight="bold">中</text>
+<path d="M288 140 v6 h118 v-6" fill="none" stroke="#444" stroke-width="1.6"/>
+<text x="348.0" y="164" font-size="13" fill="#222" text-anchor="middle">刻子(同じ3枚)</text>
+<rect x="422" y="80" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="441" y="104" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">5</text>
+<text x="441" y="124" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<rect x="462" y="80" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="481" y="104" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<text x="481" y="124" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<rect x="502" y="80" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="521" y="104" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">7</text>
+<text x="521" y="124" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<path d="M422 140 v6 h118 v-6" fill="none" stroke="#444" stroke-width="1.6"/>
+<text x="482.0" y="164" font-size="13" fill="#222" text-anchor="middle">順子</text>
+<rect x="556" y="80" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="575" y="104" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">9</text>
+<text x="575" y="124" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<rect x="596" y="80" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="615" y="104" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">9</text>
+<text x="615" y="124" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<path d="M556 140 v6 h78 v-6" fill="none" stroke="#444" stroke-width="1.6"/>
+<text x="596.0" y="164" font-size="13" fill="#222" text-anchor="middle">雀頭</text>
+<text x="20" y="210" font-size="16" fill="#111" text-anchor="start" font-weight="bold">テンパイ = あと1枚で和了．待ちの形で符が変わる</text>
+<text x="20" y="260" font-size="15" fill="#111" text-anchor="start" font-weight="bold">両面</text>
+<rect x="112" y="228" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="131" y="252" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<text x="131" y="272" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<rect x="152" y="228" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="171" y="252" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">7</text>
+<text x="171" y="272" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<path d="M280 254 L318 254" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="328" y="228" width="38" height="52" rx="5" fill="#fdeedb" stroke="#c27a1a" stroke-width="3"/>
+<text x="347" y="252" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">5</text>
+<text x="347" y="272" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<rect x="368" y="228" width="38" height="52" rx="5" fill="#fdeedb" stroke="#c27a1a" stroke-width="3"/>
+<text x="387" y="252" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">8</text>
+<text x="387" y="272" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<text x="420" y="259" font-size="13" fill="#333" text-anchor="start">連番の両側を待つ．0符．最も和了しやすい</text>
+<text x="20" y="322" font-size="15" fill="#111" text-anchor="start" font-weight="bold">嵌張</text>
+<rect x="112" y="290" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="131" y="314" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">5</text>
+<text x="131" y="334" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<rect x="152" y="290" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="171" y="314" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">7</text>
+<text x="171" y="334" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<path d="M280 316 L318 316" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="328" y="290" width="38" height="52" rx="5" fill="#fdeedb" stroke="#c27a1a" stroke-width="3"/>
+<text x="347" y="314" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<text x="347" y="334" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<text x="420" y="321" font-size="13" fill="#333" text-anchor="start">連番の間を待つ．2符</text>
+<text x="20" y="384" font-size="15" fill="#111" text-anchor="start" font-weight="bold">辺張</text>
+<rect x="112" y="352" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="131" y="376" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<text x="131" y="396" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<rect x="152" y="352" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="171" y="376" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">2</text>
+<text x="171" y="396" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<path d="M280 378 L318 378" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="328" y="352" width="38" height="52" rx="5" fill="#fdeedb" stroke="#c27a1a" stroke-width="3"/>
+<text x="347" y="376" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">3</text>
+<text x="347" y="396" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<text x="420" y="383" font-size="13" fill="#333" text-anchor="start">端の連番を待つ．2符</text>
+<text x="20" y="446" font-size="15" fill="#111" text-anchor="start" font-weight="bold">シャンポン</text>
+<rect x="112" y="414" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="131" y="438" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<text x="131" y="458" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<rect x="152" y="414" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="171" y="438" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<text x="171" y="458" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<rect x="192" y="414" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="211" y="438" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">8</text>
+<text x="211" y="458" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<rect x="232" y="414" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="251" y="438" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">8</text>
+<text x="251" y="458" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<path d="M280 440 L318 440" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="328" y="414" width="38" height="52" rx="5" fill="#fdeedb" stroke="#c27a1a" stroke-width="3"/>
+<text x="347" y="438" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<text x="347" y="458" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<rect x="368" y="414" width="38" height="52" rx="5" fill="#fdeedb" stroke="#c27a1a" stroke-width="3"/>
+<text x="387" y="438" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">8</text>
+<text x="387" y="458" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<text x="420" y="445" font-size="13" fill="#333" text-anchor="start">2つの対子の片方が刻子になる．0符</text>
+<text x="20" y="508" font-size="15" fill="#111" text-anchor="start" font-weight="bold">単騎</text>
+<rect x="112" y="476" width="38" height="52" rx="5" fill="#fffdf4" stroke="#555" stroke-width="1.5"/>
+<text x="131" y="500" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">9</text>
+<text x="131" y="520" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<path d="M280 502 L318 502" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="328" y="476" width="38" height="52" rx="5" fill="#fdeedb" stroke="#c27a1a" stroke-width="3"/>
+<text x="347" y="500" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">9</text>
+<text x="347" y="520" font-size="14" fill="#2c7a3a" text-anchor="middle" font-weight="bold">索</text>
+<text x="420" y="507" font-size="13" fill="#333" text-anchor="start">雀頭の片割れを待つ．2符</text>
+<text x="20" y="564" font-size="13.5" fill="#bb3b3b" text-anchor="start">橙色が待ち牌．待ち牌を1種類でも自分が捨てていると「フリテン」になり，ロンできない(ツモは可)</text>
+</svg>
