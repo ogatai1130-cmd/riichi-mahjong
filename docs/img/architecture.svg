@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640" role="img" aria-label="図1 全体構成と情報の流れ" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',IPAPGothic,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#444"/></marker></defs>
+<rect width="720" height="640" fill="#fff"/>
+<text x="360.0" y="30" font-size="19" fill="#111" text-anchor="middle" font-weight="bold">図1 全体構成と情報の流れ</text>
+<rect x="210" y="55" width="300" height="80" rx="8" fill="#e3eefc" stroke="#2f6fb7" stroke-width="1.8"/>
+<text x="360.0" y="80.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">engine(ゲームエンジン)</text>
+<text x="360.0" y="100.0" font-size="12.5" fill="#222" text-anchor="middle">GameState = 全情報(山，全員の手牌)</text>
+<text x="360.0" y="120.0" font-size="12.5" fill="#222" text-anchor="middle">ルールと進行をすべて管理</text>
+<rect x="20" y="65" width="130" height="60" rx="8" fill="#f1f1f1" stroke="#777" stroke-width="1.8"/>
+<text x="85.0" y="90.2" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">乱数の種 seed</text>
+<text x="85.0" y="109.2" font-size="11.5" fill="#222" text-anchor="middle">同じ種 = 同じ山</text>
+<path d="M150 95 L208 95" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="570" y="65" width="130" height="60" rx="8" fill="#e3eefc" stroke="#2f6fb7" stroke-width="1.8"/>
+<text x="635.0" y="90.2" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">core</text>
+<text x="635.0" y="109.2" font-size="11.5" fill="#222" text-anchor="middle">役・符・点数・向聴</text>
+<path d="M568 95 L512 95" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M360 135 L360 188" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="210" y="190" width="300" height="64" rx="8" fill="#fdeedb" stroke="#c27a1a" stroke-width="1.8"/>
+<text x="360.0" y="217.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">viewFor(座席)</text>
+<text x="360.0" y="237.0" font-size="12.5" fill="#222" text-anchor="middle">見える情報だけを写し取る唯一の出口</text>
+<line x1="20" y1="282" x2="700" y2="282" stroke="#bb3b3b" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="26" y="273" font-size="14" fill="#bb3b3b" text-anchor="start" font-weight="bold">情報の壁</text>
+<text x="694" y="302" font-size="12.5" fill="#bb3b3b" text-anchor="end">これより下に，他家の手牌と山は渡らない</text>
+<path d="M360 254 L360 318" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="210" y="320" width="300" height="64" rx="8" fill="#fdeedb" stroke="#c27a1a" stroke-width="1.8"/>
+<text x="360.0" y="347.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">PlayerView</text>
+<text x="360.0" y="367.0" font-size="12.5" fill="#222" text-anchor="middle">自分の手牌，全員の捨て牌と副露，点数など</text>
+<path d="M300 384 L300 410 L110 410 L110 438" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M360 384 L360 438" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M420 384 L420 410 L610 410 L610 438" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="30" y="440" width="160" height="70" rx="8" fill="#e4f4e6" stroke="#3a8a48" stroke-width="1.8"/>
+<text x="110.0" y="470.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">人間</text>
+<text x="110.0" y="490.0" font-size="12.5" fill="#222" text-anchor="middle">React の画面とタップ</text>
+<rect x="270" y="440" width="180" height="70" rx="8" fill="#e4f4e6" stroke="#3a8a48" stroke-width="1.8"/>
+<text x="360.0" y="470.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">CPU レベル1 / 2</text>
+<text x="360.0" y="490.0" font-size="12.5" fill="#222" text-anchor="middle">Agent を実装</text>
+<rect x="530" y="440" width="160" height="70" rx="8" fill="#e4f4e6" stroke="#3a8a48" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="610.0" y="470.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">将来の別AI</text>
+<text x="610.0" y="490.0" font-size="12.5" fill="#222" text-anchor="middle">Agent を実装</text>
+<path d="M110 510 L110 560 M360 510 L360 560 M610 510 L610 560" stroke="#444" stroke-width="1.8" fill="none"/>
+<path d="M110 560 L710 560 L710 160 L440 160 L440 137" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="360" y="585" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">Action(打牌，リーチ，ポン，ロンなど)を1つ選んで返す</text>
+<text x="360" y="610" font-size="13" fill="#222" text-anchor="middle">エンジンは合法手かどうかを必ず検査してから反映する</text>
+</svg>

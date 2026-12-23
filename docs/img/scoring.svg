@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 660" width="720" height="660" role="img" aria-label="図3 和了から点数移動までの計算" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',IPAPGothic,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#444"/></marker></defs>
+<rect width="720" height="660" fill="#fff"/>
+<text x="360.0" y="30" font-size="19" fill="#111" text-anchor="middle" font-weight="bold">図3 和了から点数移動までの計算</text>
+<rect x="40" y="55" width="290" height="60" rx="8" fill="#f1f1f1" stroke="#777" stroke-width="1.8"/>
+<text x="185.0" y="90.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">手牌 + 副露 + 和了牌</text>
+<rect x="390" y="55" width="290" height="60" rx="8" fill="#f1f1f1" stroke="#777" stroke-width="1.8"/>
+<text x="535.0" y="80.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">状況</text>
+<text x="535.0" y="100.0" font-size="12.5" fill="#222" text-anchor="middle">リーチ，一発，風，ドラ，海底など</text>
+<path d="M185 115 L185 148" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="40" y="150" width="290" height="64" rx="8" fill="#e3eefc" stroke="#2f6fb7" stroke-width="1.8"/>
+<text x="185.0" y="177.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">面子分解(全通りを列挙)</text>
+<text x="185.0" y="197.0" font-size="12.5" fill="#222" text-anchor="middle">待ちの形も全通りを区別</text>
+<path d="M120 214 L120 268" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M250 214 L250 240 L480 240 L480 268" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M600 115 L600 268" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="40" y="270" width="250" height="70" rx="8" fill="#fdeedb" stroke="#c27a1a" stroke-width="1.8"/>
+<text x="165.0" y="290.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">符計算</text>
+<text x="165.0" y="310.0" font-size="12.5" fill="#222" text-anchor="middle">副底20 + 面子 + 雀頭 + 待ち</text>
+<text x="165.0" y="330.0" font-size="12.5" fill="#222" text-anchor="middle">+ 和了方 → 10符単位に切り上げ</text>
+<rect x="390" y="270" width="290" height="70" rx="8" fill="#fdeedb" stroke="#c27a1a" stroke-width="1.8"/>
+<text x="535.0" y="290.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">役判定</text>
+<text x="535.0" y="310.0" font-size="12.5" fill="#222" text-anchor="middle">翻数の合計(役が0なら和了不可)</text>
+<text x="535.0" y="330.0" font-size="12.5" fill="#222" text-anchor="middle">ドラは役に数えない</text>
+<path d="M388 305 L292 305" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="340" y="297" font-size="12" fill="#222" text-anchor="middle">平和など</text>
+<path d="M165 340 L165 388" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M535 340 L535 388" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="40" y="390" width="640" height="70" rx="8" fill="#e4f4e6" stroke="#3a8a48" stroke-width="1.8"/>
+<text x="360.0" y="420.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">基本点 = 符 × 2^(翻+2)</text>
+<text x="360.0" y="440.0" font-size="12.5" fill="#222" text-anchor="middle">2000を超えるか5翻で満貫(2000)．以降，跳満3000，倍満4000，三倍満6000，役満8000</text>
+<path d="M360 460 L360 493" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="140" y="495" width="440" height="50" rx="8" fill="#e4f4e6" stroke="#3a8a48" stroke-width="1.8"/>
+<text x="360.0" y="525.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">高点法: 全分解のうち最も高い点数を採用</text>
+<path d="M360 545 L360 578" fill="none" stroke="#444" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="40" y="580" width="640" height="62" rx="8" fill="#fbe5e5" stroke="#bb3b3b" stroke-width="1.8"/>
+<text x="360.0" y="606.0" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">支払い(Payment)= 各家の増減</text>
+<text x="360.0" y="626.0" font-size="12.5" fill="#222" text-anchor="middle">親子の倍率，100点単位の切り上げ，本場，供託，責任払い．合計は必ず一致</text>
+</svg>
