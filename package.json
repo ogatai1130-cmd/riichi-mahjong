@@ -10,6 +10,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
+    "sim": "node src/sim/run.ts",
+    "replay": "node tools/replay.ts",
     "score": "node tools/score.ts",
     "docs:cases": "node tools/list-cases.ts"
   },
