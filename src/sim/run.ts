@@ -1,15 +1,27 @@
 /**
  * 自動対局のコマンド．1手ごとに整合性を検査し，結果を集計する．
- * 使い方: npm run sim -- [局数=1000] [seed の名前=default]
+ * 使い方: npm run sim -- [局数=1000] [打ち手=level1|random] [seed の名前=default]
  */
+import type { Agent } from '../ai/agent.ts';
+import { level1 } from '../ai/level1.ts';
 import { createRandom, seedFrom } from '../core/random.ts';
 import type { RoundResult } from '../engine/public.ts';
 import { playGame } from './play.ts';
 import { createRandomAgent } from './random-agent.ts';
 
 const target = Number(process.argv[2] ?? 1000);
-const name = process.argv[3] ?? 'default';
+const player = process.argv[3] ?? 'level1';
+const name = process.argv[4] ?? 'default';
 if (!Number.isInteger(target) || target <= 0) throw new Error('局数は正の整数で指定してください');
+
+/** 対局ごとの4人の打ち手 */
+function agentsFor(id: string): Agent[] {
+  if (player === 'level1') return [level1, level1, level1, level1];
+  if (player !== 'random') throw new Error(`打ち手がありません: ${player}`);
+  // 打ち方の偏りを対局ごとに変え，広い範囲の局面を通す
+  const random = createRandom(seedFrom(`agent/${id}`));
+  return [0, 1, 2, 3].map(() => createRandomAgent(random, 0.5 + random.int(6) / 10, random.int(5) / 10));
+}
 
 const counts = new Map<string, number>();
 const count = (key: string): void => {
@@ -32,11 +44,8 @@ let rounds = 0;
 let games = 0;
 while (rounds < target) {
   const id = `${name}/${games}`;
-  const random = createRandom(seedFrom(`agent/${id}`));
-  // 打ち方の偏りを対局ごとに変え，広い範囲の局面を通す
-  const agents = [0, 1, 2, 3].map(() => createRandomAgent(random, 0.5 + random.int(6) / 10, random.int(5) / 10));
   await playGame({
-    agents,
+    agents: agentsFor(id),
     seed: seedFrom(id),
     length: games % 2 === 0 ? 'hanchan' : 'tonpu',
     onRoundEnd: (g) => {
@@ -49,5 +58,5 @@ while (rounds < target) {
   games++;
 }
 
-console.log(`${games}対局 ${rounds}局を完了．例外と不整合なし (${((Date.now() - started) / 1000).toFixed(1)}秒)`);
+console.log(`${player}: ${games}対局 ${rounds}局を完了．例外と不整合なし (${((Date.now() - started) / 1000).toFixed(1)}秒)`);
 for (const [key, n] of [...counts].sort((a, b) => a[0].localeCompare(b[0], 'ja'))) console.log(`  ${key}: ${n}`);

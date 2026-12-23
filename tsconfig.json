@@ -1,10 +1,14 @@
 {
   "compilerOptions": {
     "target": "ES2023",
-    "lib": ["ES2023"],
+    "lib": [
+      "ES2023"
+    ],
     "module": "ESNext",
     "moduleResolution": "bundler",
-    "types": ["node"],
+    "types": [
+      "node"
+    ],
     "strict": true,
     "noUncheckedIndexedAccess": false,
     "exactOptionalPropertyTypes": true,
@@ -18,5 +22,13 @@
     "skipLibCheck": true,
     "noEmit": true
   },
-  "include": ["src", "tests", "tools"]
+  "include": [
+    "src/core",
+    "src/engine",
+    "src/ai",
+    "src/app",
+    "src/sim",
+    "tests",
+    "tools"
+  ]
 }
