@@ -3,6 +3,8 @@
 スマホ向けの4人打ちリーチ麻雀(人間1人対CPU3人)．CPU の強さは2段階から選べます．
 スマホのホーム画面に追加でき，オフラインで動き，途中の対局を自動で保存します．
 
+**遊ぶ: <https://ogatai1130-cmd.github.io/riichi-mahjong/>**
+
 - [設計書](docs/design.md)
 - [公開とインストールの手順](docs/publish.md)
 - [麻雀の入門](docs/mahjong-basics.md)
