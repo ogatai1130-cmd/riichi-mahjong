@@ -10,6 +10,7 @@ import { advance, applyAction, createGame, pendingDecisions } from '../engine/ga
 import type { Action, PlayerView, Seat } from '../engine/public.ts';
 import type { GameLength, GameState } from '../engine/state.ts';
 import { viewFor } from '../engine/view.ts';
+import { serializeGame } from './save.ts';
 
 export const HUMAN: Seat = 0;
 
@@ -35,12 +36,14 @@ export interface Snapshot {
 }
 
 export interface SessionOptions {
-  readonly length: GameLength;
-  readonly seed: Seed;
+  /** 新しい対局の条件，または途中保存から読んだ対局 */
+  readonly start: { readonly length: GameLength; readonly seed: Seed } | GameState;
   /** 席1〜3の打ち手 */
   readonly opponents: readonly [Agent, Agent, Agent];
   /** 待ち時間．テストでは待たない関数に差し替える */
   readonly wait: (ms: number) => Promise<void>;
+  /** 状態が変わるたびに，途中保存用の文字列を渡す．終局や不具合で続きがなくなれば null */
+  readonly onSave?: (data: string | null) => void;
 }
 
 const DELAY = { normal: { discard: 550, call: 900, auto: 450 }, fast: { discard: 180, call: 450, auto: 180 } } as const;
@@ -69,7 +72,7 @@ export class GameSession {
 
   constructor(options: SessionOptions) {
     this.#options = options;
-    this.#game = createGame(options);
+    this.#game = 'round' in options.start ? options.start : createGame(options.start);
     this.#snapshot = this.#makeSnapshot();
   }
 
@@ -116,7 +119,8 @@ export class GameSession {
       }
     } catch (e) {
       const message = e instanceof Error ? e.message : String(e);
-      this.#error = `${message} (seed=${this.#options.seed.join()})`;
+      this.#error = `${message} (seed=${this.#game.seed.join()})`;
+      if (!this.#stopped) this.#options.onSave?.(null); // 同じ場面で止まり続けないよう，続きは残さない
       this.#publish();
     }
   }
@@ -183,7 +187,9 @@ export class GameSession {
   }
 
   #update(game: GameState): void {
+    if (this.#stopped) return;
     this.#game = game;
+    this.#options.onSave?.(game.status === 'finished' ? null : serializeGame(game));
     this.#publish();
   }
 

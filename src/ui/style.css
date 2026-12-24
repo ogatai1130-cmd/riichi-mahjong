@@ -32,6 +32,9 @@ button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px 
 .choice b { font-size: 18px; }
 .choice small { color: #d5e6dd; }
 .start { min-height: 56px; font-size: 19px; }
+.start:not(.primary) { background: none; border: 2px solid var(--gold); border-radius: 12px; }
+.resume { display: grid; gap: 8px; }
+.note a { color: inherit; }
 .note { font-size: 13px; color: #d5e6dd; margin: 0; }
 .title .note { text-align: center; }
 summary { cursor: pointer; padding: 8px 0; }
@@ -150,7 +153,6 @@ button.primary { background: var(--gold); color: var(--ink); border: 0; border-r
 .sheet .buttons { display: grid; gap: 8px; padding-top: 14px; }
 .sheet .buttons button { min-height: 50px; border-radius: 12px; font-weight: 700; }
 .sheet .buttons button:not(.primary) { background: none; border: 1px solid #888; }
-.sheet .buttons .danger { color: var(--red); }
 .win + .win { border-top: 1px solid #ccc; padding-top: 12px; }
 .win-hand { --tw: min(22px, 5.6vw); display: flex; flex-wrap: wrap; gap: 6px; align-items: flex-end; margin: 6px 0; }
 .tiles { display: inline-flex; }

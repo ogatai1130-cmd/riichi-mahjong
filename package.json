@@ -17,6 +17,7 @@
     "compare": "node src/sim/compare.ts",
     "replay": "node tools/replay.ts",
     "score": "node tools/score.ts",
+    "licenses": "node tools/licenses.ts",
     "docs:cases": "node tools/list-cases.ts"
   },
   "devDependencies": {
@@ -26,6 +27,7 @@
     "@vitejs/plugin-react": "^6.4.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.5",
+    "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2"
   },
   "dependencies": {

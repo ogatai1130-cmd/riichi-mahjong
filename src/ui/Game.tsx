@@ -70,7 +70,7 @@ export function Game({ session, settings, updateSettings, onQuit }: {
             <SettingsForm settings={settings} update={updateSettings} />
             <div className="buttons">
               <button className="primary" onClick={() => setMenu(false)}>対局に戻る</button>
-              <button className="danger" onClick={onQuit}>対局をやめてタイトルへ(記録は残りません)</button>
+              <button onClick={onQuit}>タイトルへ戻る(続きから再開できます)</button>
             </div>
           </div>
         </div>

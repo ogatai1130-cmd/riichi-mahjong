@@ -5,7 +5,7 @@ import { createRandom, seedFrom } from '../../src/core/random.ts';
 import { createRandomAgent } from '../../src/sim/random-agent.ts';
 
 const session = (name: string) =>
-  new GameSession({ length: 'tonpu', seed: seedFrom(name), opponents: [level1, level1, level1], wait: async () => {} });
+  new GameSession({ start: { length: 'tonpu', seed: seedFrom(name) }, opponents: [level1, level1, level1], wait: async () => {} });
 
 /** 人間の代わりに，画面と同じ情報だけを使って操作する */
 function autoplay(s: GameSession, name: string) {
